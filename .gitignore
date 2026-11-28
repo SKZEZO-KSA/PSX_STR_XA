@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.dll
+*.[eE][xX][eE]
+*.[zZ][iI][pP]
+.build-cache/
+.build-output/
+.venv/
+.build-tools/
