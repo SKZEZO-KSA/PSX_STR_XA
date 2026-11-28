@@ -8,10 +8,6 @@ PlayStation STR video and XA audio tool for Windows by **SKZEZO**.
 
 ![PSX STR Studio playing an STR video](docs/screenshots/str-video-preview.png)
 
-### Driver 2 video preview
-
-![Driver 2 STR video preview](docs/screenshots/driver2-video-preview.png)
-
 ### XA audio tracks
 
 ![XA audio track selection and playback](docs/screenshots/xa-audio-tracks.png)
@@ -26,15 +22,12 @@ PlayStation STR video and XA audio tool for Windows by **SKZEZO**.
 
 ## Run
 
-`PSX_STR_XA.exe` is the x64 build. Windows 10/11 x64 are the intended targets; startup was checked on the current Windows host only.
+Target Windows versions for the current x64 build:
 
-| System | Architecture | Build |
-| --- | --- | --- |
-| Windows 10 | x64 | Available |
-| Windows 10 | x86 | Build script provided; EXE not built or tested yet |
-| Windows 11 | x64 | Available; separate OS test pending |
+- Windows 10 (64-bit)
+- Windows 11 (64-bit)
 
-Windows 11 has no 32-bit x86 edition.
+Run `PSX_STR_XA.exe`. Startup has been checked on the development PC; separate testing on each Windows version is pending.
 
 ## Build
 
@@ -46,16 +39,6 @@ python -m pip install -r source/requirements.txt PyInstaller
 ```
 
 Output: `PSX_STR_XA.exe`. No external FFmpeg required.
-
-## Build 32-bit
-
-On a 64-bit Windows build machine with internet access:
-
-```powershell
-.\Build-x86.ps1
-```
-
-The script installs a private Python 3.11 x86 and Zig toolchain under `.build-tools`, then creates `PSX_STR_XA_x86.exe`. Existing tools can be supplied using `-Python` and `-Zig`. Application code is shared unchanged between architectures. The x86 build still needs a successful build and runtime validation.
 
 ## Formats
 
